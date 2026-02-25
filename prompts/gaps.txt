@@ -1,0 +1,26 @@
+Based on these {count} paper/post summaries, identify research gaps — areas that are underexplored, problems lacking solutions, or opportunities not yet pursued.
+
+## Summaries
+
+{summaries}
+
+## Task
+
+Identify:
+
+### Underexplored Areas
+Topics mentioned but not deeply investigated across the papers.
+
+### Missing Baselines or Comparisons
+Where are fair comparisons lacking? What obvious baselines are missing?
+
+### Integration Opportunities
+Which techniques from different papers could be combined but haven't been?
+
+### Scaling Questions
+What works at small scale but hasn't been tested at production scale?
+
+### Evaluation Gaps
+Where are current benchmarks or evaluation methods insufficient?
+
+For each gap, explain WHY it matters and what investigating it could reveal. Reference specific papers when relevant.

@@ -1,0 +1,23 @@
+Analyze the following {count} paper/post summaries collectively to extract cross-cutting insights.
+
+## Summaries
+
+{summaries}
+
+## Task
+
+Identify and describe:
+
+### Emerging Trends
+What themes appear across multiple papers? What directions is the field moving toward?
+
+### Methodological Patterns
+What techniques, architectures, or approaches are being reused or adapted across different problems?
+
+### Surprising Findings
+What results or claims challenge conventional wisdom or are unexpected?
+
+### Cross-Paper Connections
+What connections exist between papers from different sub-fields that the authors may not have noticed?
+
+Be specific. Reference paper titles when making connections. Focus on actionable insights that could inform future research.

@@ -1,0 +1,16 @@
+Summarize the following research paper or blog post concisely.
+
+**Title**: {title}
+**Source**: {source}
+**Authors**: {authors}
+
+**Content**:
+{content}
+
+Provide a structured summary with:
+1. **Core Contribution** (2-3 sentences): What is the main idea or finding?
+2. **Methodology**: What approach or technique is used?
+3. **Key Results**: What are the notable outcomes or findings?
+4. **Limitations**: What are the acknowledged limitations or open questions?
+
+Be specific and information-dense. Avoid filler language.

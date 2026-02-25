@@ -1,0 +1,7 @@
+# Note: feedparser depends on sgmllib3k which may fail to build on Python 3.11+.
+# If so, install feedparser with: pip install --no-deps feedparser
+# and manually place sgmllib.py in site-packages.
+feedparser>=6.0.0
+httpx>=0.27.0
+trafilatura>=1.12.0
+readability-lxml>=0.8.1
